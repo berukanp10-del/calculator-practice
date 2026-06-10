@@ -1,6 +1,6 @@
 # Calculator
 
-A tiny calculator librarry implemented in Python.
+A tiny calculator library implemented in Python.
 
 ## Functions
 
